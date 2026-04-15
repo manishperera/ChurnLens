@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Backend
+backend/.venv/
+backend/app/__pycache__/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+
+# App generated files
+artifacts/
+exports/
+uploads/
+
+# Logs / temp
+*.log
+errors.txt
+lint_output.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Images / generated outputs
+roc_curve_actual.png
